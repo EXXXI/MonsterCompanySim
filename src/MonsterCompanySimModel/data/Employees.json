@@ -4370,6 +4370,11 @@
         "Type": "悪魔"
       },
       {
+        "SkillType": "属性別タイプキラー",
+        "Modifier": 2,
+        "Type": "神"
+      },
+      {
         "SkillType": "CT回避",
         "Range": "自分"
       }
@@ -4379,8 +4384,8 @@
     "Rarity": "Tier3",
     "Part": 2,
     "GuerrillaModifier": 0.1,
-    "Atk": 1410,
-    "Dex": 1520,
+    "Atk": 1630,
+    "Dex": 1750,
     "Eng": 8800
   },
   {
@@ -4638,6 +4643,11 @@
         "SkillType": "属性別タイプキラー",
         "Modifier": 2.5,
         "Type": "スピード"
+      },
+      {
+        "SkillType": "属性別タイプキラー",
+        "Modifier": 2.5,
+        "Type": "変革"
       }
     ],
     "Element": "木",
@@ -4645,8 +4655,8 @@
     "Rarity": "Tier4",
     "Part": 2,
     "GuerrillaModifier": 0.1,
-    "Atk": 1420,
-    "Dex": 1570,
+    "Atk": 1640,
+    "Dex": 1810,
     "Eng": 6700
   },
   {
