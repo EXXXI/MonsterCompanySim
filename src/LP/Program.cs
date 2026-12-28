@@ -309,6 +309,13 @@ namespace LP
         /// </summary>
         private static void MakeResult(List<RequiredBreakData> breakDatas)
         {
+            // 凸数ごとの社員リストを用意
+            Dictionary<int, List<string>> breakSum = new();
+            for(int breakCount = 1; breakCount <= MaxBreak; breakCount++)
+            {
+                breakSum.Add(breakCount, new List<string>());
+            }
+
             // 社員の凸情報
             foreach (var emp in Masters.Employees)
             {
@@ -323,6 +330,7 @@ namespace LP
                     if (variable.SolutionValue() > 0)
                     {
                         Console.WriteLine($"{emp.Name}:{breakCount}");
+                        breakSum[breakCount].Add(emp.Name);
                         break;
                     }
                 }
@@ -375,6 +383,12 @@ namespace LP
                 {
                     Console.WriteLine($"Tier秘伝の書_{breakCount}凸:{tier.SolutionValue()}");
                 }
+            }
+
+            // 凸数ごとの社員リスト
+            for (int breakCount = 1; breakCount <= MaxBreak; breakCount++)
+            {
+                Console.WriteLine($"{breakCount}:{string.Join(',', breakSum[breakCount])}");
             }
         }
     }

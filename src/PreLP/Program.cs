@@ -122,7 +122,7 @@ namespace PreLP
             CalcGradeData(part, grade, maxBreak, results);
 
             // 1部51 
-            // 2-23が13凸必須なため、ここまで2-23の2体が使用不可
+            // 2-33が13凸必須なため、ここまで2-33の2体が使用不可
             grade = 51;
             maxBreak = 13;
             Masters.IncludeTarget(Masters.Employees.Where(emp => emp.Id == 176).First()); // うまこ
@@ -205,6 +205,12 @@ namespace PreLP
 
             // 2部33
             grade = 33;
+            CalcGradeData(part, grade, maxBreak, results);
+
+            // 2部34
+            grade = 34;
+            Masters.IncludeTarget(Masters.Employees.Where(emp => emp.Id == 176).First()); // うまこ
+            Masters.IncludeTarget(Masters.Employees.Where(emp => emp.Id == 185).First()); // 藤堂
             CalcGradeData(part, grade, maxBreak, results);
 
             // 結果をJsonに書き出し
